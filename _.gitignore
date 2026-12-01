@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Erzeugte Netzplaene enthalten interne IPs und Geraetenamen
+netzplan*.html
+netzplan*.drawio
+netzplan*.md
+netzplan*.csv
+
+# macOS
+.DS_Store

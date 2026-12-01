@@ -1,0 +1,4 @@
+# Paramiko 5 hat SHA1-Schluesselaustausch und ssh-rsa entfernt,
+# aeltere IOS-15-Switches (2960X, 2960L, C1000) brauchen das aber noch.
+netmiko<5
+paramiko<5
