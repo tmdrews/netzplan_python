@@ -14,11 +14,11 @@ Ausgabe (Name per -o einstellbar):
   netzplan.csv     - Liste aller Verbindungen
 
 Voraussetzung:
-  pip3 install netmiko
+  pip install -r requirements.txt   (netmiko<5, paramiko<5)
 
 Beispiele:
-  python3 cdp_netzplan.py 192.168.3.1 -u thorsten.d
-  python3 cdp_netzplan.py 192.168.3.1 -u thorsten.d --nur-infrastruktur
+  python3 cdp_netzplan.py 10.0.0.1 -u admin
+  python3 cdp_netzplan.py 10.0.0.1 -u admin --nur-infrastruktur
 """
 import argparse
 import csv
