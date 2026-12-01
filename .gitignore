@@ -4,11 +4,12 @@ __pycache__/
 venv/
 .venv/
 
-# Erzeugte Netzplaene enthalten interne IPs und Geraetenamen
+# Erzeugte Netzplaene und Versionslisten enthalten interne IPs und Geraetenamen
 netzplan*.html
 netzplan*.drawio
 netzplan*.md
 netzplan*.csv
+ios_versionen*.csv
 
 # macOS
 .DS_Store
