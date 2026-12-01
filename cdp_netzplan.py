@@ -62,7 +62,7 @@ def kurz(intf):
 
 
 def name_norm(raw):
-    """NETDETU02.int.gmgcolor.com -> NETDETU02, Seriennummern in Klammern weg."""
+    """SWITCH01.example.local -> SWITCH01, Seriennummern in Klammern weg."""
     raw = raw.split('(')[0].strip()
     return raw if IP_RE.match(raw) else raw.split('.')[0]
 

@@ -9,10 +9,10 @@ ausschliesslich show-Befehle ausgefuehrt.
 Ausgabe: CSV mit den Spalten Nodename; Plattform; IP Adresse; Softwareversion
 
 Voraussetzung:
-  pip install "netmiko<5" "paramiko<5"
+  pip install -r requirements.txt   (netmiko<5, paramiko<5)
 
 Beispiel:
-  python3 ios_versionen.py 192.168.3.1 -u thorsten.drews
+  python3 ios_versionen.py 10.0.0.1 -u admin
 """
 import argparse
 import csv
@@ -36,7 +36,7 @@ IP_RE = re.compile(r'^\d+\.\d+\.\d+\.\d+$')
 
 
 def name_norm(raw):
-    """NETDETU02.int.gmgcolor.com -> NETDETU02"""
+    """SWITCH01.example.local -> SWITCH01"""
     raw = raw.split('(')[0].strip()
     return raw if IP_RE.match(raw) else raw.split('.')[0]
 
